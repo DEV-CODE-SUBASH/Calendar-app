@@ -1,5 +1,5 @@
-import React, { useState, useRef, useEffect } from 'react';
-import { Calendar, Search, Filter, X } from 'lucide-react';
+import React, { useState, useEffect } from 'react';
+// ...existing code...
 import Header from './components/Header';
 import FiltersPanel from './components/FiltersPanel';
 import TaskModal from './components/TaskModal';
@@ -80,7 +80,7 @@ const App: React.FC = () => {
   const [timeFilter, setTimeFilter] = useState<string | null>(null);
   const [hoveredTask, setHoveredTask] = useState<string | null>(null);
 
-  const calendarRef = useRef<HTMLDivElement>(null);
+  // Removed unused calendarRef
 
   // Generate calendar days
   const getDaysInMonth = (): (Date | null)[] => {
@@ -347,10 +347,7 @@ const App: React.FC = () => {
     });
   };
 
-  const isDateInRange = (date: Date, startDate: string, endDate: string): boolean => {
-    const dateStr = formatDate(date);
-    return dateStr >= startDate && dateStr <= endDate;
-  };
+  // Removed unused isDateInRange
 
   const days = getDaysInMonth();
   const monthName = currentDate.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });

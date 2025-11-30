@@ -28,13 +28,11 @@ const CalendarGrid: React.FC<CalendarGridProps> = ({
   handleMouseDown,
   handleMouseEnter,
   handleDayDragOver,
-  handleDragEnd,
   handleMouseUp,
   isToday,
   formatDate,
   getTasksForDate,
   setHoveredTask,
-  hoveredTask,
   handleTaskDragStart,
   handleEditTask,
   isTaskDragging
